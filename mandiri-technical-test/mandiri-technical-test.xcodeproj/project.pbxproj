@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		31692B4B30D80C3D0019FCCD /* RxCocoa in Frameworks */ = {isa = PBXBuildFile; productRef = 31692B4A30D80C3D0019FCCD /* RxCocoa */; };
+		31692B4D30D80C3D0019FCCD /* RxRelay in Frameworks */ = {isa = PBXBuildFile; productRef = 31692B4C30D80C3D0019FCCD /* RxRelay */; };
+		31692B4F30D80C3D0019FCCD /* RxSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 31692B4E30D80C3D0019FCCD /* RxSwift */; };
+		31692B5130D80C3D0019FCCD /* RxTest in Frameworks */ = {isa = PBXBuildFile; productRef = 31692B5030D80C3D0019FCCD /* RxTest */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		31692B2130D759880019FCCD /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +59,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				31692B4F30D80C3D0019FCCD /* RxSwift in Frameworks */,
+				31692B4D30D80C3D0019FCCD /* RxRelay in Frameworks */,
+				31692B4B30D80C3D0019FCCD /* RxCocoa in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -59,6 +69,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				31692B5130D80C3D0019FCCD /* RxTest in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -103,6 +114,9 @@
 			);
 			name = "mandiri-technical-test";
 			packageProductDependencies = (
+				31692B4A30D80C3D0019FCCD /* RxCocoa */,
+				31692B4C30D80C3D0019FCCD /* RxRelay */,
+				31692B4E30D80C3D0019FCCD /* RxSwift */,
 			);
 			productName = "mandiri-technical-test";
 			productReference = 31692AF030D750EF0019FCCD /* mandiri-technical-test.app */;
@@ -126,6 +140,7 @@
 			);
 			name = UnitTests;
 			packageProductDependencies = (
+				31692B5030D80C3D0019FCCD /* RxTest */,
 			);
 			productName = UnitTests;
 			productReference = 31692B1D30D759870019FCCD /* UnitTests.xctest */;
@@ -159,6 +174,9 @@
 			);
 			mainGroup = 31692AE730D750EF0019FCCD;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				31692B4930D80C3D0019FCCD /* XCRemoteSwiftPackageReference "RxSwift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 31692AF130D750EF0019FCCD /* Products */;
 			projectDirPath = "";
@@ -224,7 +242,7 @@
 				INFOPLIST_FILE = "mandiri-technical-test/Resources/Info.plist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -255,7 +273,7 @@
 				INFOPLIST_FILE = "mandiri-technical-test/Resources/Info.plist";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -469,6 +487,40 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		31692B4930D80C3D0019FCCD /* XCRemoteSwiftPackageReference "RxSwift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ReactiveX/RxSwift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.10.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		31692B4A30D80C3D0019FCCD /* RxCocoa */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 31692B4930D80C3D0019FCCD /* XCRemoteSwiftPackageReference "RxSwift" */;
+			productName = RxCocoa;
+		};
+		31692B4C30D80C3D0019FCCD /* RxRelay */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 31692B4930D80C3D0019FCCD /* XCRemoteSwiftPackageReference "RxSwift" */;
+			productName = RxRelay;
+		};
+		31692B4E30D80C3D0019FCCD /* RxSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 31692B4930D80C3D0019FCCD /* XCRemoteSwiftPackageReference "RxSwift" */;
+			productName = RxSwift;
+		};
+		31692B5030D80C3D0019FCCD /* RxTest */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 31692B4930D80C3D0019FCCD /* XCRemoteSwiftPackageReference "RxSwift" */;
+			productName = RxTest;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 31692AE830D750EF0019FCCD /* Project object */;
 }

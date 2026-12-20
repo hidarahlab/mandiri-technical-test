@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="MovieTrailerViewController" customModule="mandiri_technical_test" customModuleProvider="target">
+            <connections>
+                <outlet property="activityIndicator" destination="Act-Ind-T01" id="D1Q-vq-RZ1"/>
+                <outlet property="emptyLabel" destination="Emp-Lb-T01" id="ygH-JJ-Fum"/>
+                <outlet property="openYouTubeButton" destination="You-Tb-B01" id="f6y-V6-sr3"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+                <outlet property="webView" destination="Web-Vw-T01" id="Sgw-na-uwq"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <wkWebView contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Web-Vw-T01" userLabel="Trailer Web View">
+                    <rect key="frame" x="0.0" y="118" width="393" height="588"/>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                    <wkWebViewConfiguration key="configuration" allowsInlineMediaPlayback="YES">
+                        <wkPreferences key="preferences"/>
+                    </wkWebViewConfiguration>
+                </wkWebView>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="You-Tb-B01" userLabel="Open YouTube Button">
+                    <rect key="frame" x="16" y="718" width="361" height="50"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="50" id="Btn-Ht-C01"/>
+                    </constraints>
+                    <state key="normal" title="Open in YouTube"/>
+                    <buttonConfiguration key="configuration" style="filled" title="Open in YouTube"/>
+                </button>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="No trailer available" textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" translatesAutoresizingMaskIntoConstraints="NO" id="Emp-Lb-T01" userLabel="Empty Label">
+                    <rect key="frame" x="24" y="441" width="345" height="20.333333333333314"/>
+                    <fontDescription key="fontDescription" type="system" weight="medium" pointSize="17"/>
+                    <color key="textColor" systemColor="secondaryLabelColor"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="Act-Ind-T01" userLabel="Activity Indicator">
+                    <rect key="frame" x="178" y="432.66666666666669" width="37" height="37"/>
+                </activityIndicatorView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="Act-Ind-T01" firstAttribute="centerX" secondItem="fnl-2z-Ty3" secondAttribute="centerX" id="Act-Cx-C01"/>
+                <constraint firstItem="Act-Ind-T01" firstAttribute="centerY" secondItem="fnl-2z-Ty3" secondAttribute="centerY" id="Act-Cy-C02"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="You-Tb-B01" secondAttribute="bottom" constant="16" id="Btn-Bt-C04"/>
+                <constraint firstItem="You-Tb-B01" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="16" id="Btn-Ld-C02"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="You-Tb-B01" secondAttribute="trailing" constant="16" id="Btn-Tr-C03"/>
+                <constraint firstItem="Emp-Lb-T01" firstAttribute="centerY" secondItem="fnl-2z-Ty3" secondAttribute="centerY" id="Emp-Cy-C03"/>
+                <constraint firstItem="Emp-Lb-T01" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="24" id="Emp-Ld-C01"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="Emp-Lb-T01" secondAttribute="trailing" constant="24" id="Emp-Tr-C02"/>
+                <constraint firstItem="You-Tb-B01" firstAttribute="top" secondItem="Web-Vw-T01" secondAttribute="bottom" constant="12" id="Web-Bt-C04"/>
+                <constraint firstItem="Web-Vw-T01" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="Web-Ld-C02"/>
+                <constraint firstItem="Web-Vw-T01" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="Web-Tp-C01"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="Web-Vw-T01" secondAttribute="trailing" id="Web-Tr-C03"/>
+            </constraints>
+            <point key="canvasLocation" x="-192" y="21"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411759999999" green="0.23529411759999999" blue="0.26274509800000001" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

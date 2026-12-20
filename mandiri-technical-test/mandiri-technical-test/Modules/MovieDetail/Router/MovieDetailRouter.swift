@@ -38,5 +38,13 @@ final class MovieDetailRouter: MovieDetailRouterProtocol {
     }
 
     func navigateToTrailer(movieId: Int) {
+        let movieTrailer = MovieTrailerRouter.createModule(
+            movieId: movieId
+        )
+
+        viewController?.navigationController?.pushViewController(
+            movieTrailer,
+            animated: true
+        )
     }
 }

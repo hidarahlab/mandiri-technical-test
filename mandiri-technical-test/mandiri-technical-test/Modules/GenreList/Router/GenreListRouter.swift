@@ -33,6 +33,11 @@ final class GenreListRouter: GenreListRouterProtocol {
     }
 
     func navigateToMovieList(genre: Genre) {
-        // TODO: Integrate MovieList module
+        let movieList = MovieListRouter.createModule(genre: genre)
+
+        viewController?.navigationController?.pushViewController(
+            movieList,
+            animated: true
+        )
     }
 }

@@ -10,6 +10,7 @@ final class GenreListPresenter: GenreListPresenterProtocol {
 
     private let genresRelay = BehaviorRelay<[Genre]>(value: [])
     private let isLoadingRelay = BehaviorRelay<Bool>(value: false)
+    private let isEmptyRelay = BehaviorRelay<Bool>(value: false)
     private let errorRelay = PublishRelay<String>()
 
     var genres: Driver<[Genre]> {
@@ -18,6 +19,10 @@ final class GenreListPresenter: GenreListPresenterProtocol {
 
     var isLoading: Driver<Bool> {
         isLoadingRelay.asDriver()
+    }
+
+    var isEmpty: Driver<Bool> {
+        isEmptyRelay.asDriver()
     }
 
     var errorMessage: Signal<String> {
@@ -45,6 +50,7 @@ final class GenreListPresenter: GenreListPresenterProtocol {
         guard !isLoadingRelay.value else { return }
 
         isLoadingRelay.accept(true)
+        isEmptyRelay.accept(false)
 
         Task {
             defer {
@@ -54,6 +60,7 @@ final class GenreListPresenter: GenreListPresenterProtocol {
             do {
                 let genres = try await interactor.fetchGenres()
                 genresRelay.accept(genres)
+                isEmptyRelay.accept(genres.isEmpty)
             } catch {
                 errorRelay.accept(error.localizedDescription)
             }

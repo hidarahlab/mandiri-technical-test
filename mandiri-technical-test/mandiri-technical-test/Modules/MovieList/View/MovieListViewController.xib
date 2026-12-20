@@ -12,6 +12,7 @@
             <connections>
                 <outlet property="activityIndicator" destination="ArW-QR-fOT" id="GYx-gd-caa"/>
                 <outlet property="movieListTV" destination="vT3-Pv-CXK" id="wyg-IX-bw6"/>
+                <outlet property="emptyLabel" destination="Emp-Lbl-01A" id="Emp-Out-01A"/>
                 <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
             </connections>
         </placeholder>
@@ -24,6 +25,12 @@
                     <rect key="frame" x="0.0" y="118" width="393" height="666"/>
                     <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                 </tableView>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" text="No movies available" textAlignment="center" lineBreakMode="wordWrap" numberOfLines="0" translatesAutoresizingMaskIntoConstraints="NO" id="Emp-Lbl-01A" userLabel="Empty Label">
+                    <rect key="frame" x="24" y="440.5" width="345" height="21"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                    <nil key="textColor"/>
+                    <nil key="highlightedColor"/>
+                </label>
                 <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="ArW-QR-fOT">
                     <rect key="frame" x="178" y="432.66666666666669" width="37" height="37"/>
                 </activityIndicatorView>
@@ -31,6 +38,9 @@
             <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
             <color key="backgroundColor" systemColor="systemBackgroundColor"/>
             <constraints>
+                <constraint firstItem="Emp-Lbl-01A" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="24" id="Emp-Ld-01A"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="Emp-Lbl-01A" secondAttribute="trailing" constant="24" id="Emp-Tr-01A"/>
+                <constraint firstItem="Emp-Lbl-01A" firstAttribute="centerY" secondItem="fnl-2z-Ty3" secondAttribute="centerY" id="Emp-Cy-01A"/>
                 <constraint firstItem="vT3-Pv-CXK" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="8ul-29-3tR"/>
                 <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="vT3-Pv-CXK" secondAttribute="trailing" id="DFt-QL-EZe"/>
                 <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="vT3-Pv-CXK" secondAttribute="bottom" id="eEA-tT-ooZ"/>

@@ -6,6 +6,7 @@ protocol MovieListPresenterProtocol: AnyObject {
     var title: String { get }
     var movies: Driver<[Movie]> { get }
     var isLoading: Driver<Bool> { get }
+    var isEmpty: Driver<Bool> { get }
     var errorMessage: Signal<String> { get }
 
     func viewDidLoad()

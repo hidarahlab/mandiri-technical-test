@@ -21,7 +21,7 @@ final class MovieTrailerInteractor: MovieTrailerInteractorProtocol {
         )
 
         let trailers = response.results.filter {
-            $0.site == "YouTube" && $0.type == "Trailer"
+            $0.site == "YouTube" && $0.type == "Trailer" && !$0.key.isEmpty
         }
 
         return trailers.first(where: { $0.official }) ?? trailers.first

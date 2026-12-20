@@ -6,6 +6,7 @@ final class GenreListViewController: UIViewController {
 
     @IBOutlet private weak var genreListTV: UITableView!
     @IBOutlet private weak var activityIndicator: UIActivityIndicatorView!
+    @IBOutlet private weak var emptyLabel: UILabel!
 
     var presenter: GenreListPresenterProtocol!
 
@@ -24,6 +25,7 @@ final class GenreListViewController: UIViewController {
         title = "Movie Genres"
 
         activityIndicator.hidesWhenStopped = true
+        emptyLabel.isHidden = true
 
         let nib = UINib(
             nibName: "GenreTableViewCell",
@@ -52,6 +54,12 @@ final class GenreListViewController: UIViewController {
             .drive(activityIndicator.rx.isAnimating)
             .disposed(by: disposeBag)
 
+        Driver.combineLatest(presenter.isEmpty, presenter.isLoading) { isEmpty, isLoading in
+            !isEmpty || isLoading
+        }
+        .drive(emptyLabel.rx.isHidden)
+        .disposed(by: disposeBag)
+
         presenter.errorMessage
             .emit(onNext: { [weak self] message in
                 self?.showError(message)
@@ -76,6 +84,10 @@ final class GenreListViewController: UIViewController {
             title: "OK",
             style: .default
         ))
+
+        alert.addAction(UIAlertAction(title: "Retry", style: .default) { [weak self] _ in
+            self?.presenter.viewDidLoad()
+        })
 
         present(alert, animated: true)
     }

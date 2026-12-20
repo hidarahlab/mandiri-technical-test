@@ -11,6 +11,7 @@ final class MovieListPresenter: MovieListPresenterProtocol {
 
     private let moviesRelay = BehaviorRelay<[Movie]>(value: [])
     private let isLoadingRelay = BehaviorRelay<Bool>(value: false)
+    private let isEmptyRelay = BehaviorRelay<Bool>(value: false)
     private let errorRelay = PublishRelay<String>()
 
     private var currentPage = 0
@@ -26,6 +27,10 @@ final class MovieListPresenter: MovieListPresenterProtocol {
 
     var isLoading: Driver<Bool> {
         isLoadingRelay.asDriver()
+    }
+
+    var isEmpty: Driver<Bool> {
+        isEmptyRelay.asDriver()
     }
 
     var errorMessage: Signal<String> {
@@ -60,6 +65,7 @@ final class MovieListPresenter: MovieListPresenterProtocol {
         guard currentPage < totalPages else { return }
 
         isLoadingRelay.accept(true)
+        isEmptyRelay.accept(false)
 
         let nextPage = currentPage + 1
 
@@ -79,6 +85,7 @@ final class MovieListPresenter: MovieListPresenterProtocol {
 
                 let updatedMovies = moviesRelay.value + response.results
                 moviesRelay.accept(updatedMovies)
+                isEmptyRelay.accept(updatedMovies.isEmpty)
 
             } catch {
                 errorRelay.accept(error.localizedDescription)

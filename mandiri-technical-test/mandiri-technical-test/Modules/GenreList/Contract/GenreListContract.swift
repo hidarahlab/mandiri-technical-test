@@ -5,6 +5,7 @@ import RxCocoa
 protocol GenreListPresenterProtocol: AnyObject {
     var genres: Driver<[Genre]> { get }
     var isLoading: Driver<Bool> { get }
+    var isEmpty: Driver<Bool> { get }
     var errorMessage: Signal<String> { get }
 
     func viewDidLoad()

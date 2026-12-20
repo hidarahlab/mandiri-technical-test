@@ -5,7 +5,8 @@ import RxCocoa
 class MovieListViewController: UIViewController {
     
     @IBOutlet weak var movieListTV: UITableView!
-    @IBOutlet weak var activityIndicator: UIActivityIndicatorView!
+    @IBOutlet private weak var activityIndicator: UIActivityIndicatorView!
+    @IBOutlet private weak var emptyLabel: UILabel!
     
     var presenter: MovieListPresenterProtocol!
     
@@ -24,6 +25,7 @@ class MovieListViewController: UIViewController {
         title = presenter.title
         
         activityIndicator.hidesWhenStopped = true
+        emptyLabel.isHidden = true
         
         let nib = UINib(
             nibName: "MovieTableViewCell",
@@ -52,6 +54,12 @@ class MovieListViewController: UIViewController {
             .drive(activityIndicator.rx.isAnimating)
             .disposed(by: disposeBag)
         
+        Driver.combineLatest(presenter.isEmpty, presenter.isLoading) { isEmpty, isLoading in
+            !isEmpty || isLoading
+        }
+        .drive(emptyLabel.rx.isHidden)
+        .disposed(by: disposeBag)
+
         presenter.errorMessage
             .emit(onNext: { [weak self] message in
                 self?.showError(message)

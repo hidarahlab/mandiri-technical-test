@@ -34,6 +34,13 @@ final class MovieListRouter: MovieListRouterProtocol {
     }
 
     func navigateToMovieDetail(movieId: Int) {
-        // TODO: Integrate MovieDetail module
+        let movieDetail = MovieDetailRouter.createModule(
+            movieId: movieId
+        )
+
+        viewController?.navigationController?.pushViewController(
+            movieDetail,
+            animated: true
+        )
     }
 }

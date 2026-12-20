@@ -17,5 +17,9 @@ protocol APIEndpoint {
 extension APIEndpoint {
     var methods: HTTPMethods { .get }
     var queryItems: [URLQueryItem] { [] }
-    var headers: [String: String] { [:] }
+    var headers: [String: String] { [
+        "Authorization": "Bearer \(APIConfiguration.accessToken)",
+        "Accept": "application/json"
+    ]
+    }
 }

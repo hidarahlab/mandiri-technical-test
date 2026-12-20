@@ -6,15 +6,26 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		31692B2130D759880019FCCD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 31692AE830D750EF0019FCCD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 31692AEF30D750EF0019FCCD;
+			remoteInfo = "mandiri-technical-test";
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		31692AF030D750EF0019FCCD /* mandiri-technical-test.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "mandiri-technical-test.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		31692B1D30D759870019FCCD /* UnitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = UnitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
 		31692B0230D750F10019FCCD /* Exceptions for "mandiri-technical-test" folder in "mandiri-technical-test" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
-				Info.plist,
+				Resources/Info.plist,
 			);
 			target = 31692AEF30D750EF0019FCCD /* mandiri-technical-test */;
 		};
@@ -29,10 +40,22 @@
 			path = "mandiri-technical-test";
 			sourceTree = "<group>";
 		};
+		31692B1E30D759880019FCCD /* UnitTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = UnitTests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		31692AED30D750EF0019FCCD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		31692B1A30D759870019FCCD /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -46,6 +69,7 @@
 			isa = PBXGroup;
 			children = (
 				31692AF230D750EF0019FCCD /* mandiri-technical-test */,
+				31692B1E30D759880019FCCD /* UnitTests */,
 				31692AF130D750EF0019FCCD /* Products */,
 			);
 			sourceTree = "<group>";
@@ -54,6 +78,7 @@
 			isa = PBXGroup;
 			children = (
 				31692AF030D750EF0019FCCD /* mandiri-technical-test.app */,
+				31692B1D30D759870019FCCD /* UnitTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -83,6 +108,29 @@
 			productReference = 31692AF030D750EF0019FCCD /* mandiri-technical-test.app */;
 			productType = "com.apple.product-type.application";
 		};
+		31692B1C30D759870019FCCD /* UnitTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 31692B2330D759880019FCCD /* Build configuration list for PBXNativeTarget "UnitTests" */;
+			buildPhases = (
+				31692B1930D759870019FCCD /* Sources */,
+				31692B1A30D759870019FCCD /* Frameworks */,
+				31692B1B30D759870019FCCD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				31692B2230D759880019FCCD /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				31692B1E30D759880019FCCD /* UnitTests */,
+			);
+			name = UnitTests;
+			packageProductDependencies = (
+			);
+			productName = UnitTests;
+			productReference = 31692B1D30D759870019FCCD /* UnitTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -95,6 +143,10 @@
 				TargetAttributes = {
 					31692AEF30D750EF0019FCCD = {
 						CreatedOnToolsVersion = 26.2;
+					};
+					31692B1C30D759870019FCCD = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = 31692AEF30D750EF0019FCCD;
 					};
 				};
 			};
@@ -113,12 +165,20 @@
 			projectRoot = "";
 			targets = (
 				31692AEF30D750EF0019FCCD /* mandiri-technical-test */,
+				31692B1C30D759870019FCCD /* UnitTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		31692AEE30D750EF0019FCCD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		31692B1B30D759870019FCCD /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -135,7 +195,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		31692B1930D759870019FCCD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		31692B2230D759880019FCCD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 31692AEF30D750EF0019FCCD /* mandiri-technical-test */;
+			targetProxy = 31692B2130D759880019FCCD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		31692B0430D750F10019FCCD /* Debug */ = {
@@ -319,6 +394,46 @@
 			};
 			name = Release;
 		};
+		31692B2430D759880019FCCD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ibk.online.id.UnitTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/mandiri-technical-test.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/mandiri-technical-test";
+			};
+			name = Debug;
+		};
+		31692B2530D759880019FCCD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ibk.online.id.UnitTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/mandiri-technical-test.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/mandiri-technical-test";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -336,6 +451,15 @@
 			buildConfigurations = (
 				31692B0430D750F10019FCCD /* Debug */,
 				31692B0530D750F10019FCCD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		31692B2330D759880019FCCD /* Build configuration list for PBXNativeTarget "UnitTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				31692B2430D759880019FCCD /* Debug */,
+				31692B2530D759880019FCCD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

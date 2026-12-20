@@ -1,10 +1,3 @@
-//
-//  MovieDetailRouter.swift
-//  mandiri-technical-test
-//
-//  Created by Rahmad Hidayat on 20/12/26.
-//
-
 import UIKit
 
 final class MovieDetailRouter: MovieDetailRouterProtocol {
@@ -34,10 +27,16 @@ final class MovieDetailRouter: MovieDetailRouterProtocol {
     }
 
     func navigateToReviews(movieId: Int) {
-        // TODO: Integrate MovieReview module
+        let movieReview = MovieReviewRouter.createModule(
+            movieId: movieId
+        )
+
+        viewController?.navigationController?.pushViewController(
+            movieReview,
+            animated: true
+        )
     }
 
     func navigateToTrailer(movieId: Int) {
-        // TODO: Integrate MovieTrailer module
     }
 }

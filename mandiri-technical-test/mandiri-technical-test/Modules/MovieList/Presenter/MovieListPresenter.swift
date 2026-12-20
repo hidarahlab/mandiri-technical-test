@@ -1,10 +1,3 @@
-//
-//  MovieListPresenter.swift
-//  mandiri-technical-test
-//
-//  Created by Rahmad Hidayat on 20/12/26.
-//
-
 import Foundation
 import RxSwift
 import RxCocoa

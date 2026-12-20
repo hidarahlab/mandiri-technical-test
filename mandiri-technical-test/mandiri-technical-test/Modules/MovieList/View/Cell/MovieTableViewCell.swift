@@ -1,10 +1,3 @@
-//
-//  MovieTableViewCell.swift
-//  mandiri-technical-test
-//
-//  Created by Rahmad Hidayat on 20/12/26.
-//
-
 import UIKit
 
 class MovieTableViewCell: UITableViewCell {
@@ -53,7 +46,6 @@ class MovieTableViewCell: UITableViewCell {
 
                 self?.posterImageView.image = image
             } catch {
-                // Keep placeholder when image loading fails.
             }
         }
     }

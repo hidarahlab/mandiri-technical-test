@@ -1,10 +1,3 @@
-//
-//  MovieDetailViewController.swift
-//  mandiri-technical-test
-//
-//  Created by Rahmad Hidayat on 20/12/26.
-//
-
 import UIKit
 import RxSwift
 import RxCocoa
@@ -123,7 +116,6 @@ class MovieDetailViewController: UIViewController {
 
                 self?.backdropImageView.image = image
             } catch {
-                // Keep placeholder when image loading fails.
             }
         }
     }

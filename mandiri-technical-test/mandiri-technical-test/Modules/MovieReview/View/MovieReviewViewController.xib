@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="MovieReviewViewController" customModule="mandiri_technical_test" customModuleProvider="target">
+            <connections>
+                <outlet property="activityIndicator" destination="aSM-BW-aS5" id="stR-YS-dzI"/>
+                <outlet property="emptyLabel" destination="anz-V5-85R" id="4Ka-Mt-GVD"/>
+                <outlet property="reviewListTV" destination="A7g-ft-fik" id="d0a-Cq-IWE"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Reviews" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nzY-D5-bro">
+                    <rect key="frame" x="16.000000000000004" y="118" width="62.333333333333343" height="21"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                    <nil key="textColor"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="A7g-ft-fik">
+                    <rect key="frame" x="0.0" y="144" width="393" height="640"/>
+                    <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                </tableView>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="No Reviews Available" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="anz-V5-85R">
+                    <rect key="frame" x="116.5" y="440.5" width="160" height="21"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                    <nil key="textColor"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="large" translatesAutoresizingMaskIntoConstraints="NO" id="aSM-BW-aS5">
+                    <rect key="frame" x="178" y="432.66666666666669" width="37" height="37"/>
+                </activityIndicatorView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="aSM-BW-aS5" firstAttribute="centerY" secondItem="fnl-2z-Ty3" secondAttribute="centerY" id="20I-JL-AIo"/>
+                <constraint firstItem="A7g-ft-fik" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="H3n-Zk-BkI"/>
+                <constraint firstItem="nzY-D5-bro" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="J74-CE-ewn"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="A7g-ft-fik" secondAttribute="trailing" id="OIL-fH-hDs"/>
+                <constraint firstItem="aSM-BW-aS5" firstAttribute="centerX" secondItem="fnl-2z-Ty3" secondAttribute="centerX" id="S40-Wy-z1Z"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="A7g-ft-fik" secondAttribute="bottom" id="bhv-LG-u57"/>
+                <constraint firstItem="anz-V5-85R" firstAttribute="centerX" secondItem="fnl-2z-Ty3" secondAttribute="centerX" id="efd-HL-W6y"/>
+                <constraint firstItem="anz-V5-85R" firstAttribute="centerY" secondItem="fnl-2z-Ty3" secondAttribute="centerY" id="o4I-Zr-vxD"/>
+                <constraint firstItem="A7g-ft-fik" firstAttribute="top" secondItem="nzY-D5-bro" secondAttribute="bottom" constant="5" id="o9a-wS-jEo"/>
+                <constraint firstItem="nzY-D5-bro" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="16" id="yBu-QP-wQF"/>
+            </constraints>
+            <point key="canvasLocation" x="15" y="118"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>
